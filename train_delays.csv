@@ -1,0 +1,16 @@
+﻿Train No.,Previous Delay,Weather,Time,Day,Next Delay
+12728,0,Clear,Morning,Monday,2
+12728,5,Clear,Morning,Tuesday,6
+12728,10,Fog,Morning,Wednesday,16
+12728,15,Rain,Evening,Thursday,20
+12728,20,Fog,Night,Friday,27
+12806,0,Clear,Morning,Monday,1
+12806,8,Rain,Afternoon,Tuesday,12
+12806,12,Fog,Morning,Wednesday,19
+12806,18,Clear,Evening,Thursday,19
+12806,25,Rain,Night,Friday,31
+12738,3,Clear,Afternoon,Monday,4
+12738,7,Fog,Morning,Tuesday,13
+12738,14,Rain,Evening,Wednesday,20
+12738,22,Fog,Night,Thursday,30
+12738,30,Clear,Morning,Friday,31
